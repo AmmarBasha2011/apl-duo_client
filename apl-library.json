@@ -1,0 +1,20 @@
+{
+  "name": "duo_client",
+  "package": "duo_client",
+  "version": "1.0.0",
+  "title": "مكتبة duo_client — مكتبة duo_client للغة APL للغة APL",
+  "description": "مكتبة duo_client للغة APL. كلمات عربية للغة APL تلف حزمة duo_client.",
+  "entry": "duo_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "duo_client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "duo_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-duo_client"
+}
