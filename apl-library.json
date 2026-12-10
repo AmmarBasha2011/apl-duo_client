@@ -3,7 +3,7 @@
  "package": "duo_client",
  "version": "1.0.0",
  "title": "مكتبة duo_client للغة APL",
- "description": "مكتبة duo_client للغة APL. كلمات عربية للغة APL تلف حزمة duo_client.",
+ "description": "إدارة حسابات Duo للأمان بأسماء عربية: إضافة المديرين ورموز TOTP.",
  "entry": "duo_client_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
